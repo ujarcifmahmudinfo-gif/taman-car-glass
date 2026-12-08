@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Taman Car Glass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#06122c);--alt:light-dark(#eef3fb,#0a1a3e);--ink:light-dark(#0a1a3a,#e9f0ff);--mut:light-dark(#4a5a78,#a9b8d8);--navy:#0b2a63;--deep:#05112b;--cy:#19d3f5;--line:light-dark(#d7e0ef,#1b2d58);--card:light-dark(#ffffff,#0d1f4a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.06;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(56px,8vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--cy);color:#04122e}.btn.p:hover{background:#62e4fb}
+.btn.g{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);backdrop-filter:blur(6px)}
+:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+.lead{color:var(--mut);font-size:17px;max-width:62ch}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+.nav{position:fixed;inset:0 0 auto;z-index:30;color:#fff;transition:background .3s,box-shadow .3s}
+.nav.s{background:rgba(5,17,43,.94);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px Archivo,sans-serif}
+.logo span{color:var(--cy)}
+.links{display:flex;gap:28px;font-size:15px}.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
+.nav .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media(max-width:900px){.links{display:none}}
+@media(max-width:420px){.nav .btn .t{display:none}}
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--deep);overflow:hidden;padding-top:120px}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,17,43,.96) 0%,rgba(5,17,43,.82) 42%,rgba(5,17,43,.25) 100%),linear-gradient(0deg,rgba(5,17,43,.9),transparent 45%)}
+.hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px;align-items:end}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:7px 14px;border-radius:99px;background:rgba(25,211,245,.14);color:#a6f1ff;font-size:14px;font-weight:500;backdrop-filter:blur(6px)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 0 4px rgba(25,211,245,.25)}
+.hero h1{font-size:clamp(40px,6vw,76px);font-weight:900;margin:18px 0 20px;letter-spacing:-.01em}
+.hero .lead{color:#c9d6f0;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(12px);border-radius:20px;padding:22px;display:grid;gap:16px}
+.stat div{display:flex;align-items:baseline;gap:12px}
+.stat b{font:900 40px Archivo,sans-serif;color:var(--cy);line-height:1}
+.stat span{color:#dbe6ff;font-size:15px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero::after{background:linear-gradient(0deg,rgba(5,17,43,.97) 30%,rgba(5,17,43,.55) 100%)}.stat{grid-template-columns:repeat(3,minmax(0,1fr))}.stat div{flex-direction:column;gap:4px}.stat b{font-size:30px}.stat span{font-size:13px}}
+.strip{background:var(--navy);color:#fff;padding:20px max(5vw,16px)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;font-weight:500;font-size:15px}
+.strip span{display:flex;align-items:center;gap:10px}
+.strip span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cy)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px -26px rgba(11,42,99,.55)}
+.card figure{margin:0;aspect-ratio:4/3;overflow:hidden}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover figure img{transform:scale(1.05)}
+.card .b{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:22px}
+.card p{color:var(--mut);font-size:15px}
+.card ul{margin:6px 0 0;padding:0;list-style:none;font-size:14px;display:flex;flex-wrap:wrap;gap:8px}
+.card li{padding:5px 12px;border-radius:99px;background:var(--alt)}
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}}
+#work{background:var(--deep);color:#fff}
+#work .lead{color:#b9c8e8}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:40px}
+.ba figure{margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3}
+.ba img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:16px;top:16px;padding:7px 14px;border-radius:99px;font-weight:600;font-size:14px;background:rgba(5,17,43,.82);backdrop-filter:blur(6px)}
+.tag.ok{background:var(--cy);color:#04122e}
+.ba figcaption{position:absolute;inset:auto 0 0;padding:40px 20px 18px;background:linear-gradient(0deg,rgba(5,17,43,.92),transparent);font-size:15px;color:#dbe6ff}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:14px;margin-top:18px}
+.gal figure{margin:0;border-radius:18px;overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal .t{grid-row:span 2}
+.gal figcaption{position:absolute;inset:auto 0 0;padding:28px 14px 12px;background:linear-gradient(0deg,rgba(5,17,43,.9),transparent);font-size:14px}
+@media(max-width:860px){.ba{grid-template-columns:minmax(0,1fr)}.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:180px}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.step{background:var(--alt);border-radius:20px;padding:28px}
+.step .ic{width:48px;height:48px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:22px;margin-bottom:8px}.step p{color:var(--mut)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+#checker{background:var(--alt)}
+.chk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px);box-shadow:0 30px 60px -40px rgba(11,42,99,.5)}
+.tool label{display:block;font-weight:600;margin:0 0 10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.opts button{min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.res{border-radius:14px;padding:18px 20px;background:var(--alt);display:flex;gap:14px;align-items:flex-start}
+.res b{display:block;font:800 22px Archivo,sans-serif;margin-bottom:4px}
+.res .dot{flex:none;width:14px;height:14px;border-radius:50%;margin-top:8px}
+.res p{color:var(--mut);font-size:15px}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+@media(max-width:860px){.chk{grid-template-columns:minmax(0,1fr)}}
+.cta2{position:relative;border-radius:28px;overflow:hidden;color:#fff;min-height:320px;display:flex;align-items:center}
+.cta2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,42,99,.97) 30%,rgba(11,42,99,.6))}
+.cta2 .in{position:relative;z-index:1;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;width:100%}
+.cta2 h2{font-size:clamp(28px,3.6vw,42px)}
+.cta2 p{color:#c9d7f5;margin-top:10px}
+.kurd{font-size:16px;color:#a6f1ff;margin-top:12px}
+.faq{max-width:840px;margin-top:32px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--cy);font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 22px 20px;color:var(--mut)}
+#quote{background:var(--alt)}
+.qt{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+.contact{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+.contact a,.contact div{display:flex;gap:14px;align-items:center;text-decoration:none;font-size:17px;font-weight:500;padding:12px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.contact .ic{width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--navy)}
+.contact small{display:block;color:var(--mut);font-size:13px;font-weight:400}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-content:start}
+.f{display:flex;flex-direction:column;gap:6px}.f.w{grid-column:1/-1}
+.f label{font-weight:600;font-size:14px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cy);box-shadow:0 0 0 3px rgba(25,211,245,.25)}
+.ok{grid-column:1/-1;display:none;padding:14px 16px;border-radius:12px;background:rgba(25,211,245,.14);font-size:15px}
+@media(max-width:860px){.qt{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);color:#c3d1ee;padding:48px max(5vw,16px) 28px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
+footer .logo{color:#fff;margin-bottom:12px}
+footer h4{font:700 15px Archivo,sans-serif;color:#fff;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+footer small{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:18px;color:#8ea2cc}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Taman Car Glass home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 24 L8 9 Q9 6 12 6 H22 Q25 6 26 9 L30 24 Z" fill="#19d3f5"/><path d="M11 10 L15 10 L10 21 L7 21 Z" fill="#fff" opacity=".75"/><rect x="2" y="24" width="30" height="4" rx="2" fill="#fff"/></svg>
+      Taman <span>Car Glass</span>
+    </a>
+    <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#checker">Repair or replace</a><a href="#faq">FAQ</a><a href="#quote">Contact</a></nav>
+    <a class="btn p" href="tel:07405878767"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span class="t">07405 878767</span></a>
+  </div>
+</header>
+<section class="band hero" id="top">
+  <img src="hero-windscreen-replacement.webp" alt="Old BMW windscreen removed and resting on a Stoke-on-Trent street during a mobile replacement" fetchpriority="high">
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i>Mobile windscreen specialists in Stoke-on-Trent</span>
+      <h1>Your windscreen, repaired or replaced on your driveway</h1>
+      <p class="lead">Taman Car Glass brings 20 years of experience to every chip, crack and full replacement. We come to your home or workplace with everything needed and leave your car clean and safe to drive.</p>
+      <div class="cta"><a class="btn p" href="#quote">Get a free quote</a><a class="btn g" href="https://wa.me/447405878767">WhatsApp a photo</a></div>
+    </div>
+    <div class="stat" aria-label="Key facts">
+      <div><b>20</b><span>years of experience</span></div>
+      <div><b>100%</b><span>mobile, we come to you</span></div>
+      <div><b>✓</b><span>warranty on chip repairs</span></div>
+    </div>
+  </div>
+</section>
+<div class="strip"><div class="wrap"><span>Cars, vans and commercial vehicles</span><span>All makes and models</span><span>Front, rear and side glass</span><span>English and Kurdish spoken</span><span>Free, no obligation quotes</span></div></div>
+<section class="band" id="services">
+  <div class="wrap">
+    <h2 class="reveal">Auto glass services done properly</h2>
+    <p class="lead reveal" style="margin-top:14px">From a small stone chip to a full windscreen on a van, every job is carried out with quality glass, the right adhesives and two decades of hands on experience.</p>
+    <div class="svc">
+      <article class="card reveal"><figure><img src="bmw-chip-repair.webp" alt="Chip repair kit set up on a BMW 3 Series bonnet" loading="lazy"></figure><div class="b"><h3>Chip repair</h3><p>Catch it early and save the screen. A resin repair restores strength and clarity, usually in under an hour.</p><ul><li>Warranty included</li><li>Under 1 hour</li></ul></div></article>
+      <article class="card reveal"><figure><img src="new-windscreen-fitted.webp" alt="New windscreen fitted and taped while the adhesive sets" loading="lazy"></figure><div class="b"><h3>Windscreen replacement</h3><p>When a crack is too big or in your line of sight, we fit a new screen matched to your make and model.</p><ul><li>All makes</li><li>Fitted at your door</li></ul></div></article>
+      <article class="card reveal"><figure><img src="citroen-rear-screen.webp" alt="Smashed rear screen on a Citroen DS5 at night before replacement" loading="lazy"></figure><div class="b"><h3>Rear and side glass</h3><p>Broken rear screen or side window after a break in? We clear the glass and secure your car again.</p><ul><li>Glass cleared</li><li>Evening call outs</li></ul></div></article>
+      <article class="card reveal"><figure><img src="van-windscreen.webp" alt="New windscreen fitted to a white work van" loading="lazy"></figure><div class="b"><h3>Vans and commercial</h3><p>Windscreens for vans, recovery trucks and work vehicles, so your business is back on the road fast.</p><ul><li>Fleet friendly</li><li>Flexible times</li></ul></div></article>
+      <article class="card reveal"><figure><img src="jaguar-rear-glass.webp" alt="Blue Jaguar XF with new rear glass taped in place in a workshop" loading="lazy"></figure><div class="b"><h3>Prestige vehicles</h3><p>BMW, Jaguar, Mercedes and more. Careful work with trim and sensors refitted exactly as they came off.</p><ul><li>Careful trim work</li><li>Clean finish</li></ul></div></article>
+      <article class="card reveal"><figure><img src="mobile-kit-on-bonnet.webp" alt="Protective mat and tool bag laid on a car bonnet for a mobile job" loading="lazy"></figure><div class="b"><h3>Mobile service</h3><p>No garage trip needed. We protect your paintwork, do the job where you park, and tidy up after.</p><ul><li>Home or work</li><li>Paintwork protected</li></ul></div></article>
+    </div>
+  </div>
+</section>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2 class="reveal">Real jobs across Stoke-on-Trent</h2>
+    <p class="lead reveal" style="margin-top:14px">Every photo here is our own work, taken on the day. Old glass out, new glass in, car handed back ready for the road.</p>
+    <div class="ba">
+      <figure class="reveal"><img src="windscreen-removed.webp" alt="Car with its windscreen removed, dashboard exposed" loading="lazy"><span class="tag">Before</span><figcaption>Damaged screen cut out cleanly, frame prepared for the new glass.</figcaption></figure>
+      <figure class="reveal"><img src="new-windscreen-fitted.webp" alt="Same car with a brand new windscreen fitted" loading="lazy"><span class="tag ok">After</span><figcaption>New windscreen bonded and taped while the adhesive cures.</figcaption></figure>
+    </div>
+    <div class="gal">
+      <figure class="t reveal"><img src="chip-repair-resin.webp" alt="Resin injector fitted over a windscreen chip with warranty sticker" loading="lazy"><figcaption>Chip repair with warranty</figcaption></figure>
+      <figure class="reveal"><img src="jaguar-rear-glass.webp" alt="Jaguar rear glass replacement" loading="lazy"><figcaption>Jaguar XF rear glass</figcaption></figure>
+      <figure class="reveal"><img src="mobile-kit-on-bonnet.webp" alt="Mobile kit set up on a silver car" loading="lazy"><figcaption>Set up on the driveway</figcaption></figure>
+      <figure class="t reveal"><img src="citroen-rear-screen.webp" alt="Citroen DS5 smashed rear screen at night" loading="lazy"><figcaption>Late call out, Citroen DS5</figcaption></figure>
+      <figure class="reveal"><img src="van-windscreen.webp" alt="Van windscreen replacement" loading="lazy"><figcaption>Van windscreen</figcaption></figure>
+      <figure class="reveal"><img src="hero-windscreen-replacement.webp" alt="Old windscreen removed beside a BMW" loading="lazy"><figcaption>BMW screen swap</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="band" id="how">
+  <div class="wrap">
+    <h2 class="reveal">Sorted in three simple steps</h2>
+    <div class="steps">
+      <div class="step reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#19d3f5" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></div><h3>Send a photo</h3><p>Call, text or WhatsApp a picture of the damage with your make, model and where the car is.</p></div>
+      <div class="step reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#19d3f5" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Get a clear price</h3><p>A straight quote with no surprises, and a time that suits you, evenings included.</p></div>
+      <div class="step reveal"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#19d3f5" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg></div><h3>We fix it where you are</h3><p>We arrive, do the job, clean up, and you drive away with clear, safe glass.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="checker">
+  <div class="wrap chk">
+    <div class="reveal">
+      <h2>Repair or replace? Check in seconds</h2>
+      <p class="lead" style="margin-top:14px">Most small chips can be repaired if you act quickly, which costs far less than a new screen. Pick the size and position for an instant guide, then send us a photo for a firm answer.</p>
+    </div>
+    <div class="tool reveal">
+      <label id="l1">How big is the damage?</label>
+      <div class="opts" role="group" aria-labelledby="l1" data-k="size"><button type="button" data-v="s" aria-pressed="true">Smaller than a 5p coin</button><button type="button" data-v="m" aria-pressed="false">Up to a £1 coin</button><button type="button" data-v="l" aria-pressed="false">Bigger, or a long crack</button></div>
+      <label id="l2">Where is it on the glass?</label>
+      <div class="opts" role="group" aria-labelledby="l2" data-k="pos"><button type="button" data-v="out" aria-pressed="true">Passenger side or edge</button><button type="button" data-v="in" aria-pressed="false">In the driver's line of sight</button></div>
+      <div class="res" id="res" aria-live="polite"></div>
+      <p class="note">A guide only. Final advice follows a look at the damage.</p>
+    </div>
+  </div>
+</section>
+<section class="band" style="padding-top:0;padding-bottom:0">
+  <div class="wrap cta2 reveal">
+    <img src="chip-repair-resin.webp" alt="" loading="lazy">
+    <div class="in">
+      <div><h2>Chipped this morning? Get it sorted today</h2><p>The sooner a chip is repaired, the less likely it is to spread into a crack.</p><p class="kurd" lang="ckb" dir="rtl">گۆڕین و چاککردنی هەموو جۆرە جامێکی ئۆتۆمبێل</p></div>
+      <a class="btn p" href="tel:07405878767">Call 07405 878767</a>
+    </div>
+  </div>
+</section>
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2 class="reveal">Questions drivers ask</h2>
+    <div class="faq">
+      <details><summary>How long does a chip repair take?</summary><p>Most chip repairs take around 30 to 45 minutes and you can drive away straight after.</p></details>
+      <details><summary>How long does a windscreen replacement take?</summary><p>Fitting usually takes one to two hours. The adhesive then needs a short safe drive away time, which we confirm on the day.</p></details>
+      <details><summary>Do you come to me?</summary><p>Yes. Taman Car Glass is fully mobile across Stoke-on-Trent and nearby areas, so we work at your home, workplace or wherever the car is safely parked.</p></details>
+      <details><summary>Is there a warranty?</summary><p>Yes, chip repairs come with a warranty. Ask for the details when you book.</p></details>
+      <details><summary>Can a chip fail an MOT?</summary><p>Damage larger than 10mm in the area directly in front of the driver, or larger than 40mm elsewhere in the wiper swept area, can fail an MOT. Repairing early helps avoid that.</p></details>
+      <details><summary>Do you work on vans and prestige cars?</summary><p>Yes, from vans and recovery trucks to BMW, Jaguar and Mercedes. Send the make and model for a quote.</p></details>
+      <details><summary>Do you speak Kurdish?</summary><p>Yes, we speak English and Kurdish, so you can explain the problem in whichever you prefer.</p></details>
+    </div>
+  </div>
+</section>
+<section class="band" id="quote">
+  <div class="wrap qt">
+    <div class="reveal">
+      <h2>Get your free quote</h2>
+      <p class="lead" style="margin-top:14px">The quickest way is a call or a photo on WhatsApp. Or fill in the form and we will get back to you.</p>
+      <div class="contact">
+        <a href="tel:07405878767"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#19d3f5" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span><span>07405 878767<small>Call or text</small></span></a>
+        <a href="https://wa.me/447405878767"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#19d3f5" stroke-width="2"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.5z"/></svg></span><span>WhatsApp<small>Send a photo of the damage</small></span></a>
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#19d3f5" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>Stoke-on-Trent, UK<small>Mobile service across the area</small></span></div>
+        <a href="https://www.facebook.com/profile.php?id=61577138012824"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#19d3f5" d="M14 8V6.5c0-.8.2-1.5 1.5-1.5H17V2h-2.6C11.7 2 11 3.8 11 6v2H9v3h2v11h3V11h2.4l.6-3z"/></svg></span><span>Facebook<small>See our latest jobs</small></span></a>
+      </div>
+    </div>
+    <form id="qf" class="reveal" novalidate>
+      <div class="f"><label for="n">Name</label><input id="n" name="n" autocomplete="name" required></div>
+      <div class="f"><label for="ph">Phone</label><input id="ph" name="ph" type="tel" autocomplete="tel" required></div>
+      <div class="f"><label for="v">Vehicle make and model</label><input id="v" name="v" placeholder="e.g. BMW 3 Series"></div>
+      <div class="f"><label for="s">Service</label><select id="s" name="s"><option>Chip repair</option><option>Windscreen replacement</option><option>Rear or side glass</option><option>Van or commercial</option><option>Not sure</option></select></div>
+      <div class="f w"><label for="pc">Postcode</label><input id="pc" name="pc" autocomplete="postal-code" placeholder="e.g. ST1"></div>
+      <div class="f w"><label for="m">What happened?</label><textarea id="m" name="m"></textarea></div>
+      <div class="f w"><button class="btn p" type="submit">Request my quote</button></div>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#top">Taman <span>Car Glass</span></a><p>Mobile windscreen repair and replacement in Stoke-on-Trent. 20 years of experience, English and Kurdish spoken.</p></div>
+    <div><h4>Services</h4><ul><li><a href="#services">Chip repair</a></li><li><a href="#services">Windscreen replacement</a></li><li><a href="#services">Rear and side glass</a></li><li><a href="#services">Vans and commercial</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:07405878767">07405 878767</a></li><li><a href="https://wa.me/447405878767">WhatsApp</a></li><li>Stoke-on-Trent, UK</li></ul></div>
+    <small>© <span id="yr"></span> Taman Car Glass. All rights reserved.</small>
+  </div>
+</footer>
+<script>
+{
+  const nav=document.getElementById('nav');
+  const onScroll=()=>nav.classList.toggle('s',scrollY>40);
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const st={size:'s',pos:'out'},res=document.getElementById('res');
+  const out={rep:['#16c784','Good news, this looks repairable','A quick resin repair should restore the glass. Book soon before it spreads.'],maybe:['#f5b301','Possibly repairable','It depends on the exact damage. Send a photo and we will confirm repair or replacement.'],rpl:['#ff5a6a','Likely a replacement','Damage this size or in the driver\'s view usually needs a new windscreen. We can fit it at your location.']};
+  const draw=()=>{let k='rep';if(st.size==='l')k='rpl';else if(st.pos==='in')k=st.size==='s'?'maybe':'rpl';else if(st.size==='m')k='maybe';const [c,t,p]=out[k];res.innerHTML='<span class="dot" style="background:'+c+'"></span><div><b>'+t+'</b><p>'+p+'</p></div>'};
+  document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));st[g.dataset.k]=b.dataset.v;draw()}));
+  draw();
+  const f=document.getElementById('qf'),ok=document.getElementById('ok');
+  f.addEventListener('submit',e=>{e.preventDefault();const n=f.n.value.trim(),ph=f.ph.value.trim();ok.style.display='block';if(!n||!ph){ok.textContent='Please add your name and phone number so we can reach you.';return}ok.textContent='Thanks '+n+'. For the fastest quote, call or WhatsApp 07405 878767 with a photo of the damage.'});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
